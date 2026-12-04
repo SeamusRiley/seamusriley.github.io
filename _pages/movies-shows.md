@@ -102,6 +102,9 @@ See Also <a href="/books/">Books I Have Read</a>, <a href="/stage-productions/">
   - Recommended by Angel Walker
 - Louis
   - Recommended by Me
+- Manchester by the Sea
+  - Directed by Kenneth Lonergan
+  - Recommended by Me
 - Mean Girls
   - Recommended by Me
 - Moon
