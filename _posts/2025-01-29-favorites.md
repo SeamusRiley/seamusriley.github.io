@@ -88,6 +88,8 @@ Our favorite things say a lot about us. At a certain point I started recording m
       - Roger Federer <a id="roger-federer" href="#roger-federer" class="favlink" title="Link to this item">#</a>
     - Architect <a id="architect" href="#architect" class="favlink" title="Link to this item">#</a>
       - Frank Lloyd Wright <a id="frank-lloyd-wright" href="#frank-lloyd-wright" class="favlink" title="Link to this item">#</a>
+    - Dancer <a id="dancer" href="#dancer" class="favlink" title="Link to this item">#</a>
+      - Emeline Rochefeuille <a id="emeline-rochefeuille" href="#emeline-rochefeuille" class="favlink" title="Link to this item">#</a>
   - Animal <a id="animal" href="#animal" class="favlink" title="Link to this item">#</a>
     - Jackrabbit <a id="jackrabbit" href="#jackrabbit" class="favlink" title="Link to this item">#</a>
       - Owl <a id="owl" href="#owl" class="favlink" title="Link to this item">#</a>
