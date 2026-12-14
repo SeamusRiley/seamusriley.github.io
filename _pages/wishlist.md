@@ -22,6 +22,7 @@ sitemap: false
 - **Javert Costume**
 - **The Wallet from The Secret Life of Walter Mitty**
 - **Regulation Hard Hat** (white)
+- **Red Nylon Workout/Jiu Jitsu Pants**
 - **Nighthawks Fedora** (closest approximation of the one in the Edward Hopper painting)
 
 ## Furniture & Decor
@@ -47,6 +48,8 @@ sitemap: false
 - **Camera Lucida**
 - **Mr. A Comic Book**
 - **Backflip Training Strap Harness**
+- **Drop Foot for WEN 3920 Scroll Saw** (part 3920B-050)
+- **Tiny Electronics Screwdrivers**
 
 ## Collectables (Things I Always Want)
 
