@@ -51,6 +51,7 @@ sitemap: false
 - **Backflip Training Strap Harness**
 - **Drop Foot for WEN 3920 Scroll Saw** (part 3920B-050)
 - **Tiny Electronics Screwdrivers**
+- **Channellock Tongue and Groove Plier 440, 12 in** (preferably not Chinesium)
 
 ## Collectables (Things I Always Want)
 
@@ -59,6 +60,5 @@ sitemap: false
 - **Quality Graphic Globes**
 - **Any Copper**
 - **Bendy Wire**
-- **Channellock Tongue and Groove Plier 440, 12 in** (preferably not Chinesium)
 
 *Last updated 2026-12-14.*
