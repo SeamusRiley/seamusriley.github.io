@@ -11,7 +11,7 @@ sitemap: false
 - **Corded Air Pressure Duster**
 - **Microfiber Cloth**
 - **In-line Mic Amplifier**
-- **Cloudlift** (in-line gain booster)
+- **Cloudlifter** (in-line gain booster)
 - **Heart Monitor**
 - **Bluetooth Mouse** (programmable buttons a plus; blue/teal/red/white a plus)
 
