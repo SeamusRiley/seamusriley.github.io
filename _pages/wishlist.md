@@ -23,6 +23,7 @@ sitemap: false
 - **The Wallet from The Secret Life of Walter Mitty**
 - **Regulation Hard Hat** (white)
 - **Red Nylon Workout/Jiu Jitsu Pants**
+- **Cloudlift**
 - **Nighthawks Fedora** (closest approximation of the one in the Edward Hopper painting)
 
 ## Furniture & Decor
