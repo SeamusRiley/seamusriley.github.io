@@ -11,6 +11,7 @@ sitemap: false
 - **Corded Air Pressure Duster**
 - **Microfiber Cloth**
 - **In-line Mic Amplifier**
+- **Cloudlift** (in-line gain booster)
 - **Heart Monitor**
 - **Bluetooth Mouse** (programmable buttons a plus; blue/teal/red/white a plus)
 
@@ -23,7 +24,6 @@ sitemap: false
 - **The Wallet from The Secret Life of Walter Mitty**
 - **Regulation Hard Hat** (white)
 - **Red Nylon Workout/Jiu Jitsu Pants**
-- **Cloudlift**
 - **Nighthawks Fedora** (closest approximation of the one in the Edward Hopper painting)
 
 ## Furniture & Decor
