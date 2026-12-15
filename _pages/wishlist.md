@@ -30,7 +30,6 @@ sitemap: false
 - **Framed Picture of the Wisconsin Dells Leap**
 - **Framed Pictures of Me and Friends**
 - **Framed Portraits of Historical Figures**
-- **Bed Frame Materials**
 - **Nice Picture Frames w/ Glass** (any size; no imitation wood or matte black MDF)
 - **Butter Dish**
 - **Any Candle** (scented preferred)
