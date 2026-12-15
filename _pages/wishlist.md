@@ -48,7 +48,6 @@ sitemap: false
 - **Camera Lucida**
 - **Mr. A Comic Book**
 - **Backflip Training Strap Harness**
-- **Tiny Electronics Screwdrivers**
 - **Channellock Tongue and Groove Plier 440, 12 in** (preferably not Chinesium)
 
 ## Collectables (Things I Always Want)
