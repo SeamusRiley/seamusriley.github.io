@@ -48,7 +48,6 @@ sitemap: false
 - **Camera Lucida**
 - **Mr. A Comic Book**
 - **Backflip Training Strap Harness**
-- **Drop Foot for WEN 3920 Scroll Saw** (part 3920B-050)
 - **Tiny Electronics Screwdrivers**
 - **Channellock Tongue and Groove Plier 440, 12 in** (preferably not Chinesium)
 
