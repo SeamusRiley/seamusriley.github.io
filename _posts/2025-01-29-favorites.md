@@ -212,6 +212,7 @@ Our favorite things say a lot about us. At a certain point I started recording m
 28. Never Miss Twice – James Clear <a id="never-miss-twice" href="#never-miss-twice" class="favlink" title="Link to this item">#</a>
 29. That guy... that is not my kind of guy. – Jerry Stiller <a id="that-guy-that-is-not" href="#that-guy-that-is-not" class="favlink" title="Link to this item">#</a>
 30. Forbearance is the hallmark of your creed – Mary Poppins <a id="forbearance-is-the-hallmark" href="#forbearance-is-the-hallmark" class="favlink" title="Link to this item">#</a>
+31. Think of the pretentious expenditures of the rich.... My advice to young people is don't go there. To hell with pretentious expenditure. – Charlie Munger <a id="think-of-the-pretentious-expenditures" href="#think-of-the-pretentious-expenditures" class="favlink" title="Link to this item">#</a>
 </details>
 
 <style>
