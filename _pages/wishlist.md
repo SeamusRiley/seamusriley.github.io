@@ -33,6 +33,7 @@ sitemap: false
 - **Nice Picture Frames w/ Glass** (any size; no imitation wood or matte black MDF)
 - **Butter Dish**
 - **Any Candle** (scented preferred)
+- **Full Size Print of The Outsider from Impression of the Void**
 
 ## Miscellaneous
 
@@ -57,4 +58,4 @@ sitemap: false
 - **Any Copper**
 - **Bendy Wire**
 
-*Last updated 2026-12-14.*
+*Last updated 2026-12-16.*
